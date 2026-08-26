@@ -1,0 +1,1 @@
+I would choose SQL when I have data that is organized in tables and needs to be connected, such as users and their posts. I would choose NoSQL when I need more flexible data that can easily change or have different structures.
